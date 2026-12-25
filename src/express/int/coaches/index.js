@@ -1,0 +1,14 @@
+import { loco, parlor, dining } from './front.js';
+import { cabins } from './cabins.js';
+import { suite, observatory, cinema } from './mid.js';
+import { onsen } from './onsen.js';
+import { library } from './library.js';
+import { club } from './club.js';
+import { aquarium } from './aquarium.js';
+import { market } from './market.js';
+import { aurora } from './aurora.js';
+import { garage } from './garage.js';
+import { beach, inari, hanami } from './realms.js';
+import { ryokan, family, playroom, yule } from './winter.js';
+const MAP = [loco, parlor, dining, cabins, suite, observatory, cinema, onsen, library, club, aquarium, market, aurora, ryokan, family, playroom, yule, beach, inari, hanami, garage];
+export const roomDef = async i => MAP[i];

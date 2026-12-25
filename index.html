@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no" />
+    <title>Meridian Express · The Star Line</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a0b10'/%3E%3Cpath d='M16 4l3.2 9.2L28 16l-8.8 2.8L16 28l-3.2-9.2L4 16l8.800-2.800z' fill='%23e9b04a'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="express.css" />
+  </head>
+  <body class="loading">
+    <canvas id="gl" tabindex="0" aria-label="Meridian Express 3D view"></canvas>
+<div id="marks" aria-hidden="true"></div>
+<div id="reticle"></div>
+
+<div id="hud">
+  <div class="brand"><strong>Meridian Express</strong><span id="world">Terra</span></div>
+  <nav class="tools">
+    <button data-do="board" id="b-board">Board</button>
+    <button data-do="drive" id="b-drive">Drive</button>
+    <button data-do="camera" id="b-cam">Camera</button>
+    <button data-do="warp">Warp</button>
+    <button data-do="dock" id="b-dock">Depart</button>
+    <button data-do="nav">Chart</button>
+    <button data-do="city">City</button>
+    <button data-do="trains">Trains</button>
+    <button data-do="paper">News</button>
+    <button data-do="sound" id="b-sound">Sound</button>
+    <button data-do="settings">Settings</button>
+    <button data-do="help">Controls</button>
+  </nav>
+  <div class="drive">
+    <div class="spd"><b id="speed">0</b><span>km/s</span></div>
+    <div class="bar"><i id="thr"></i></div>
+    <button id="b-auto" data-do="auto"><span id="pilot">Autopilot</span></button>
+  </div>
+  <div class="train"><div class="cap"><b id="car-name"></b><span id="car-sub"></span></div><div id="strip"></div></div>
+</div>
+
+<div id="cab" aria-hidden="true"><div id="cab-ladder"><i data-n="5">P5</i><i data-n="4">P4</i><i data-n="3">P3</i><i data-n="2">P2</i><i data-n="1">P1</i><i data-n="0">N</i><i data-n="-1">B1</i><i data-n="-2">B2</i><i data-n="-3">B3</i><i data-n="-4">B4</i><i data-n="-5">B5</i><i data-n="-6">B6</i><i data-n="-7">B7</i><i data-n="-8">EB</i></div><div class="c"><em id="cab-mode"></em><b id="cab-stop"></b><i id="cab-jp"></i><span id="cab-dist"></span><span id="cab-lim"></span></div><p id="cab-keys"></p></div>
+
+<button id="prompt"><kbd>E</kbd><span><b id="p-label"></b><i id="p-sub"></i></span></button>
+<button id="stand" data-do="stand"><kbd>Q</kbd><span><b>Stand up</b></span></button>
+<div id="hint" role="status"></div>
+<div id="toast" role="status"></div>
+<div id="arrive"></div>
+<div id="scope"></div>
+<aside id="panel" aria-label="Panel"></aside>
+<div id="piano"></div>
+<div id="stick"><i></i></div>
+
+<div id="intro">
+  <div class="mark">
+    <h1>Meridian Express</h1>
+    <p>Five stations, twenty-odd trains, and one of them is yours to drive.</p>
+    <div class="load"><i id="lbar"></i></div>
+    <button id="start" disabled>Loading</button>
+  </div>
+</div>
+<div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
