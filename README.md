@@ -22,31 +22,47 @@ Build on top of this repository to make **Meridian Express · The Star Line** fe
 
 ### 2. Restore the Iconic Arrival, Stop & Lift-Off Sequence
 - Bring back the highlight animation from the earlier build:
-  - When a train **arrives and stops**, it smoothly **settles downward** and **releases steam/gas**.
+  - When a train **arrives and stops**, it **lands and settles downward automatically and very smoothly**, then **releases steam/gas**.
+  - **Auto-stopping must be buttery smooth** with zero abrupt snaps or jolts.
   - When **departing / starting to drive**, it **lifts slightly upward** before accelerating away.
 
-### 3. Much Bigger Map & More Stations
-- **Significantly expand the map** so stations are **much farther apart** and traveling between them feels genuinely meaningful.
+### 3. Much Bigger Map, Expanded Terminus & More Stations
+- **Significantly expand the map** so stations are **much farther apart**—especially for **flying trains**, which should cover genuinely **long distances** between stops.
+- **Expand the main terminus** to handle the larger fleet, VIP trains, ticket counters, and proper boarding bridges.
 - **Increase the station count** by adding both:
   - **More major stations** (larger cities, hubs, distinct landmarks and atmospheres).
   - **Minor / small stops** (villages, rural platforms, nature/scenic halts, small towns).
 - Make every station feel different to explore, with unique buildings, environments, and nature across the route.
 
-### 4. Real-World Train Variety & Exterior/Interior Craft
-- Add real-world variety across the fleet—**local commuters, regional trains, express services, bullet trains (Shinkansen), etc.**—each serving a clear role with:
+### 4. Real-World Fleet, VIP Trains & Perfect Synchronization
+- **Add more trains** across the network—and keep **every train strictly synchronized** (timetables, tracks, doors, arrivals, departures, and platform slots) so there are **zero mismatches, overlaps, or desyncs**.
+- **Add VIP flagship trains (like the player's Meridian Express):** Create multiple luxury VIP trains matching the Express's quality tier, each with its own **distinct color scheme/livery**, interior styling, and **unique destinations** (never copy-pasted clones).
+- Add real-world variety across the rest of the fleet—**local commuters, regional trains, express services, bullet trains (Shinkansen), etc.**—each serving a clear role with:
   - **Distinct, high-quality exteriors** (replace the cheap-looking outer models).
   - **High-quality windows** matching the player's Meridian Express.
   - **Distinct, fully working interiors** suited to each train type.
 - Ensure **every coach functions properly** inside and out, matching the scale suggested by its exterior.
 
-### 5. Audio & Voice Announcements
+### 5. Ticket Booking System
+- Add a fun, real-life-style **ticket booking system** where players can browse trains, classes, and routes, book rides, and enjoy the journey properly (paired with physical **ticket counters** at the station).
+
+### 6. Overhaul Warp / Hyperspace Effect
+- The current **warp / hyperspace effect** looks cheap and has visual glitches.
+- **Completely rebuild it** so it looks smooth, cinematic, convincing, and completely glitch-free during departure, transit, and exit.
+
+### 7. Audio & Voice Announcements
+- **Fix and overhaul the train sounds**—the current audio sounds rough and unconvincing. Rebuild it so every sound feels realistic and pleasant:
+  - **Train passing** (realistic whoosh / Doppler).
+  - **Train arriving / slowing / braking / stopping / departing** ambience and steam release.
 - **Remove the bad male Japanese TTS voice.**
 - **Keep the female English TTS voice** (it sounds good and clear).
-- **Improve train sound realism**, especially:
-  - **Train passing** (realistic whoosh / Doppler).
-  - **Train arriving / slowing / stopping / departing** ambience.
 
-### 6. Critical Bugs & Glitches to Fix
+### 8. Performance Optimization & Seamless Door Transitions
+- **Eliminate lag and stutters** across the whole game—optimize draw calls, geometry, asset loading, and scene updates properly.
+- **Make door transitions completely seamless:** Fix the loading lag/freeze when entering or walking through doors between platforms, coaches, and buildings.
+- **Close the physical gap between platform/track and train door:** Right now there is empty space between the track and door yet you still step inside. Add proper boarding bridges, steps, or gap fillers so boarding looks and feels grounded and real.
+
+### 9. Critical Bugs & Glitches to Fix
 - **Jammed train doors (player trapped):** Fix all boarding/exit doors so you can always get out of the train reliably.
 - **Other trains' doors stuck open:** Ensure AI/service train doors properly close before departure and cycle cleanly.
 - **Glitched cities at other stations:** Fix rendering, placement, and loading bugs across every secondary station's city.
@@ -61,16 +77,20 @@ Build on top of this repository to make **Meridian Express · The Star Line** fe
 - [ ] All changes made directly in this repo (`Systembugg/made-by-opus`)
 - [ ] Player's Meridian Express and other flying trains fly **without** floating air tracks and each has a unique trail
 - [ ] Bullet/rail-specific trains keep appropriate tracks
-- [ ] Trains settle down & release steam on stop, and lift up before departing
+- [ ] Trains land & settle down smoothly automatically, auto-stop smoothly, release steam on stop, and lift up before departing
+- [ ] Seamless door transitions (no loading lag) and physical boarding bridge/steps closing the track-to-door gap
 - [ ] No jammed doors on player train; other trains' doors open and close cleanly
 - [ ] All coaches function properly and exteriors + windows match the Express's quality
-- [ ] Distinct train types (local, express, bullet) with matching interiors
-- [ ] Bigger map with more distant major stations and minor stops
+- [ ] Larger fleet with every train perfectly in sync (zero mismatches/overlaps)
+- [ ] Distinct train types (local, express, bullet) + VIP luxury trains in distinct colors with unique destinations
+- [ ] Working real-life-style ticket booking system and physical ticket counters
+- [ ] Expanded main terminus, bigger map with long-distance flying routes, distant major stations, and minor stops
 - [ ] Each station has unique atmosphere, nature, architecture, and zero glitched cities
+- [ ] Overhauled, cinematic, glitch-free warp / hyperspace effect
+- [ ] Performance optimized (lags and stutters eliminated)
 - [ ] Building rendering glitches and overlapping props fixed (including escalator booth)
-- [ ] Ticket counters added
 - [ ] Male Japanese TTS removed; female English TTS kept
-- [ ] Passing and arriving train audio upgraded
+- [ ] Train audio fully overhauled (passing, arriving, braking, departing)
 - [ ] All controls verified working properly
 
 ---
